@@ -1,0 +1,12 @@
+{
+  "name": "shuntatoda-plugins",
+  "description": "Shunta Toda が使っている Claude Code プラグイン集",
+  "owner": { "name": "Shunta Toda", "url": "https://github.com/ShuntaToda" },
+  "plugins": [
+    {
+      "name": "explainer-doc-making",
+      "source": "./plugins/explainer-doc-making",
+      "description": "説明資料（HTML・まとめページ・構成図）を作る・直すときの書き方と検査の手順"
+    }
+  ]
+}
