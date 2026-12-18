@@ -17,11 +17,15 @@ description: "説明資料（アーティファクト・HTML・まとめペー�
 
 ## 検査する
 
+doccheck はこのスキルの `${CLAUDE_SKILL_DIR}/doccheck` にある。初回は手元に写してから `npm i` する（プラグインの置き場所や共有フォルダの上で `npm i` しない）。
+
 ```bash
-node <doccheck の場所>/doccheck.mjs 資料.html
+[ -d /tmp/doccheck/node_modules ] || { cp -r "${CLAUDE_SKILL_DIR}/doccheck" /tmp/doccheck && (cd /tmp/doccheck && npm i); }
+node /tmp/doccheck/doccheck.mjs 資料.html
 ```
 
-- doccheck の場所が分からなければ人に聞く。共有フォルダやネットワークのマウント上だと `npm i` がとても遅いので、手元（`/tmp` など）に写してから `npm i` し、そこから流す（例: `cp -r <doccheck の場所> /tmp/doccheck && cd /tmp/doccheck && npm i`）。
+- HTML のデザイン検査には Playwright とブラウザが必要。無ければ `/tmp/doccheck` で `npm i playwright && npx playwright install chromium` する。Chrome を使うなら `CHROME_PATH` で指定する。
+- 詳しい使い方とルールの足し方は `${CLAUDE_SKILL_DIR}/doccheck/README.md` を読む。
 - error が 0 になるまで直す。warn は読んで、直すかどうかを決める。
 - 指摘を消すために文字を小さくしたり、設定を緩めたりしない。
 

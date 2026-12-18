@@ -1,0 +1,26 @@
+{
+  "text": {
+    "textlint": {
+      "preset-ja-technical-writing": { "ja-no-mixed-period": false, "no-exclamation-question-mark": false, "sentence-length": { "max": 80 } }
+    },
+    "ng": [
+      { "pattern": "人日|[0-9０-９]+\\s*[〜~～-]\\s*[0-9０-９]+\\s*(営業)?日", "message": "工数・日数の目安は書かない" },
+      { "pattern": "確度", "message": "確度は書かない" },
+      { "pattern": "要る", "message": "「必要」を使う" },
+      { "pattern": "(管理の外|管理できている)(物)", "message": "「物」でなく「リソース」を使う" }
+    ],
+    "titleConclusion": ["べき$", "すれば", "足りる", "で十分", "しましょう", "が必要$", "になります$", "できます$"]
+  },
+  "design": {
+    "viewport": { "width": 1280, "height": 800 },
+    "mobileWidth": 390,
+    "minFontPx": 16,
+    "smallTextMaxChars": 30,
+    "minLineHeight": 1.6,
+    "maxContentWidthPx": 1200,
+    "minSectionGapPx": 56,
+    "maxCardsPerRow": 3,
+    "maxCharsPerScreen": 400,
+    "requireFigureFirst": true
+  }
+}

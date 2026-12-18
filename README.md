@@ -15,7 +15,12 @@ Claude Code のセッションの中からは `/plugin marketplace add ShuntaTod
 
 | 名前 | 内容 |
 | --- | --- |
-| [explainer-doc-making](plugins/explainer-doc-making) | 説明資料（HTML・まとめページ・構成図）を作る・直すときの書き方と、doccheck での検査の手順 |
+| [explainer-doc-making](plugins/explainer-doc-making) | 説明資料（HTML・まとめページ・構成図）を作る・直すときの書き方と、文章とデザインの静的検査ツール doccheck（同梱） |
+
+## 必要なもの
+
+- Node.js 20 以上（doccheck を動かすため）
+- HTML のデザイン検査には Playwright とブラウザ（詳しくは [doccheck の README](plugins/explainer-doc-making/skills/explainer-doc-making/doccheck/README.md)）
 
 ## ライセンス
 

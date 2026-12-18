@@ -1,7 +1,7 @@
 {
   "name": "explainer-doc-making",
   "description": "説明資料（アーティファクト・HTML・まとめページ・構成図）を作る・直すときに使う。書いたら doccheck で文章とデザインを静的に検査し、エラーが 0 になるまで直す。",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": { "name": "Shunta Toda", "url": "https://github.com/ShuntaToda" },
   "repository": "https://github.com/ShuntaToda/claude-plugins",
   "license": "MIT"
